@@ -4,4 +4,4 @@
 ## 👤 Author
 
 **Karan**
-[LinkedIn](https://www.linkedin.com/in/karanmeher/) · [GitHub](https://github.com/karan-meher)
+[LinkedIn](https://www.linkedin.com/in/jasvir-singh-1b7bb1202)
